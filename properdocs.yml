@@ -123,12 +123,9 @@ plugins:
   - exclude:
       glob:
         - _*
+        - "*/_*"
         # - guidelines/_*/*
         - guidelines/*
-        - getting_started/_*/*
-        - evk/_*/*
-        - history/_*/*
-        - appendix/_*/*
   - glightbox
   - include-markdown
   # - mkdocs-video
